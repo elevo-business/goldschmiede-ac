@@ -1,0 +1,2203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goldschmiede Diana Cruz | Handgefertigter Schmuck & Trauringe in Aachen</title>
+    <meta name="description" content="Goldschmiedemeisterin Diana Cruz fertigt einzigartige Schmuckstücke, Trauringe & bietet Workshops in Aachen. 20 Jahre Meisterhandwerk. Recyceltes Gold. Direkt am Theater.">
+    <meta name="keywords" content="Goldschmiede Aachen, Trauringe Aachen, Schmuck handgefertigt, Goldschmied, Eheringe schmieden, Workshops Schmuck, Diana Cruz">
+    <meta property="og:title" content="Goldschmiede Diana Cruz — Meisterhandwerk in Aachen">
+    <meta property="og:description" content="Einzigartige Schmuckstücke, handgefertigt von Goldschmiedemeisterin Diana Cruz. Trauringe, Workshops & Neuanfertigungen.">
+    <meta property="og:image" content="https://goldschmiedeaachen.de/wp-content/uploads/2025/05/Goldschmied-Aachen-1024x1024.jpg">
+    <meta property="og:url" content="https://goldschmiedeaachen.de">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="https://goldschmiedeaachen.de/wp-content/uploads/2019/07/website-logo.png">
+    <link rel="apple-touch-icon" href="https://goldschmiedeaachen.de/wp-content/uploads/2019/07/website-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* === RESET & VARIABLES === */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --black: #08080a;
+            --dark: #0e0e12;
+            --dark-surface: #141418;
+            --dark-elevated: #1a1a20;
+            --gold: #c8a45e;
+            --gold-light: #dbc07a;
+            --gold-dark: #a8873d;
+            --cream: #f5f0e8;
+            --cream-soft: #ede6d8;
+            --text: #e8e4dd;
+            --text-dim: #9a968e;
+            --text-muted: #6b6860;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'DM Sans', system-ui, sans-serif;
+            --nav-height: 72px;
+            --section-padding: clamp(80px, 12vw, 140px);
+        }
+
+        /* === HEADLINE SAFETY === */
+        h1, h2, h3, h4, h5, h6,
+        .hero-title, .section-title, .headline,
+        [class*="title"], [class*="heading"] {
+            word-spacing: normal !important;
+            white-space: normal;
+            overflow-wrap: break-word;
+            text-rendering: optimizeLegibility;
+        }
+        h1 span, h2 span, h3 span,
+        .hero-title span, .section-title span {
+            display: inline;
+            word-spacing: normal;
+        }
+        .word-reveal span {
+            display: inline-block;
+            margin-right: 0.25em;
+        }
+        .word-reveal span:last-child {
+            margin-right: 0;
+        }
+
+        /* === BASE === */
+        html {
+            scroll-behavior: smooth;
+            scrollbar-width: thin;
+            scrollbar-color: var(--gold-dark) var(--dark);
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--black);
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img { max-width: 100%; height: auto; display: block; }
+        a { color: var(--gold); text-decoration: none; transition: color 0.3s; }
+        a:hover { color: var(--gold-light); }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 clamp(20px, 5vw, 48px);
+        }
+
+        /* === NAVIGATION === */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: var(--nav-height);
+            z-index: 1000;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+        }
+
+        .nav.scrolled {
+            background: rgba(8, 8, 10, 0.92);
+            backdrop-filter: blur(20px) saturate(1.2);
+            border-bottom: 1px solid rgba(200, 164, 94, 0.08);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 clamp(20px, 5vw, 48px);
+        }
+
+        .nav-logo img {
+            height: 44px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dim);
+            font-size: 0.82rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links a:hover::after { width: 100%; }
+
+        .nav-cta {
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold) !important;
+            padding: 8px 20px;
+            font-size: 0.78rem !important;
+            letter-spacing: 0.15em !important;
+            transition: all 0.4s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold) !important;
+            color: var(--black) !important;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text);
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        /* === HERO === */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: var(--nav-height);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 60% 50% at 75% 50%, rgba(200, 164, 94, 0.06) 0%, transparent 70%),
+                radial-gradient(ellipse 80% 60% at 20% 80%, rgba(200, 164, 94, 0.03) 0%, transparent 60%);
+            z-index: 1;
+        }
+
+        .hero-grain {
+            position: absolute;
+            inset: 0;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(40px, 6vw, 80px);
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-text {
+            padding: clamp(20px, 4vw, 40px) 0;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--gold);
+            font-family: var(--font-body);
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            margin-bottom: 28px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeUp 0.8s 0.3s forwards;
+        }
+
+        .hero-eyebrow::before {
+            content: '';
+            width: 40px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+            font-weight: 300;
+            line-height: 1.15;
+            color: var(--cream);
+            margin-bottom: 24px;
+            letter-spacing: -0.01em;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--gold);
+            font-weight: 400;
+        }
+
+        .hero-title .word {
+            display: inline-block;
+            margin-right: 0.22em;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: wordReveal 0.6s forwards;
+        }
+
+        .hero-title .word:last-child { margin-right: 0; }
+
+        .hero-sub {
+            font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+            color: var(--text-dim);
+            max-width: 440px;
+            line-height: 1.8;
+            margin-bottom: 36px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeUp 0.8s 1.2s forwards;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeUp 0.8s 1.5s forwards;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            background: var(--gold);
+            color: var(--black);
+            font-family: var(--font-body);
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.2), transparent);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(200, 164, 94, 0.3);
+            color: var(--black);
+        }
+
+        .btn-primary:hover::before { opacity: 1; }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            background: transparent;
+            color: var(--gold);
+            font-family: var(--font-body);
+            font-size: 0.82rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border: 1px solid rgba(200, 164, 94, 0.3);
+            cursor: pointer;
+            transition: all 0.4s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--gold);
+            background: rgba(200, 164, 94, 0.05);
+            color: var(--gold);
+        }
+
+        .hero-image {
+            position: relative;
+            opacity: 0;
+            transform: translateX(40px);
+            animation: fadeLeft 1s 0.5s forwards;
+        }
+
+        .hero-image img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            filter: brightness(0.95) contrast(1.05);
+        }
+
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 1px solid rgba(200, 164, 94, 0.15);
+            z-index: -1;
+        }
+
+        .hero-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 40%;
+            background: linear-gradient(to top, var(--black), transparent);
+            pointer-events: none;
+        }
+
+        .hero-trust {
+            position: absolute;
+            bottom: 40px;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            opacity: 0;
+            animation: fadeUp 0.8s 2s forwards;
+        }
+
+        .hero-trust-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(24px, 4vw, 56px);
+            padding: 20px 0;
+            border-top: 1px solid rgba(200, 164, 94, 0.08);
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            letter-spacing: 0.08em;
+        }
+
+        .trust-item i { color: var(--gold-dark); width: 16px; height: 16px; }
+
+        /* === GOLD DIVIDER === */
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+            opacity: 0.3;
+        }
+
+        /* === SECTION STYLING === */
+        section {
+            padding: var(--section-padding) 0;
+            position: relative;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--gold);
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .section-eyebrow::before {
+            content: '';
+            width: 32px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 300;
+            color: var(--cream);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            letter-spacing: -0.01em;
+        }
+
+        .section-title em {
+            font-style: italic;
+            color: var(--gold);
+        }
+
+        .section-sub {
+            font-size: 1rem;
+            color: var(--text-dim);
+            max-width: 560px;
+            line-height: 1.8;
+        }
+
+        /* === ATMOSPHERE BAND === */
+        .atmosphere {
+            padding: clamp(60px, 8vw, 100px) 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .atmosphere-quote {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .atmosphere-quote blockquote {
+            font-family: var(--font-display);
+            font-size: clamp(1.6rem, 3vw, 2.4rem);
+            font-weight: 300;
+            font-style: italic;
+            color: var(--cream);
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .atmosphere-quote cite {
+            display: block;
+            font-style: normal;
+            color: var(--gold);
+            font-size: 0.82rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            font-family: var(--font-body);
+        }
+
+        .atmosphere-quote::before,
+        .atmosphere-quote::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 1px;
+            background: var(--gold-dark);
+            margin: 0 auto 32px;
+        }
+
+        .atmosphere-quote::after {
+            margin: 32px auto 0;
+        }
+
+        /* === SERVICES / WAS SUCHST DU === */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .service-card {
+            background: var(--dark-surface);
+            border: 1px solid rgba(200, 164, 94, 0.06);
+            padding: 0;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            group: true;
+        }
+
+        .service-card:hover {
+            border-color: rgba(200, 164, 94, 0.15);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+
+        .service-card-img {
+            aspect-ratio: 4/3;
+            overflow: hidden;
+        }
+
+        .service-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .service-card:hover .service-card-img img {
+            transform: scale(1.06);
+        }
+
+        .service-card-body {
+            padding: 28px 24px 32px;
+        }
+
+        .service-card-icon {
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--cream);
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .service-card .card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gold);
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            transition: gap 0.3s;
+        }
+
+        .service-card:hover .card-link { gap: 14px; }
+
+        /* === TRAURINGE SECTION === */
+        .trauringe {
+            background: var(--dark-surface);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .trauringe::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 50%;
+            height: 100%;
+            background: radial-gradient(ellipse at 30% 50%, rgba(200, 164, 94, 0.04) 0%, transparent 70%);
+        }
+
+        .trauringe-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: clamp(40px, 6vw, 80px);
+            align-items: center;
+        }
+
+        .trauringe-image {
+            position: relative;
+        }
+
+        .trauringe-image img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+
+        .trauringe-image .img-accent {
+            position: absolute;
+            bottom: -16px;
+            left: -16px;
+            width: 120px;
+            height: 120px;
+            border: 1px solid rgba(200, 164, 94, 0.2);
+        }
+
+        .trauringe-text h2 {
+            margin-bottom: 24px;
+        }
+
+        .trauringe-features {
+            list-style: none;
+            margin: 28px 0 36px;
+        }
+
+        .trauringe-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(200, 164, 94, 0.06);
+            color: var(--text-dim);
+            font-size: 0.92rem;
+        }
+
+        .trauringe-features li i {
+            color: var(--gold);
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        /* === SIGNATURE FEATURE: Schmuckstück-Entstehung === */
+        .process {
+            background: var(--dark);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            margin-top: 48px;
+        }
+
+        .process-step {
+            background: var(--dark-surface);
+            padding: 40px 28px;
+            position: relative;
+            text-align: center;
+            transition: all 0.5s;
+            cursor: default;
+        }
+
+        .process-step:hover {
+            background: var(--dark-elevated);
+        }
+
+        .process-step::before {
+            content: attr(data-step);
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-weight: 300;
+            color: rgba(200, 164, 94, 0.08);
+            position: absolute;
+            top: 16px;
+            right: 20px;
+            line-height: 1;
+        }
+
+        .process-step-icon {
+            width: 48px;
+            height: 48px;
+            border: 1px solid rgba(200, 164, 94, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--gold);
+            transition: all 0.4s;
+        }
+
+        .process-step:hover .process-step-icon {
+            background: rgba(200, 164, 94, 0.08);
+            border-color: var(--gold);
+        }
+
+        .process-step h4 {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--cream);
+            margin-bottom: 10px;
+        }
+
+        .process-step p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        /* === WORKSHOPS === */
+        .workshops-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .workshop-card {
+            display: flex;
+            background: var(--dark-surface);
+            border: 1px solid rgba(200, 164, 94, 0.06);
+            overflow: hidden;
+            transition: all 0.5s;
+        }
+
+        .workshop-card:hover {
+            border-color: rgba(200, 164, 94, 0.15);
+            transform: translateY(-3px);
+        }
+
+        .workshop-card-img {
+            width: 180px;
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+
+        .workshop-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+
+        .workshop-card:hover .workshop-card-img img {
+            transform: scale(1.06);
+        }
+
+        .workshop-card-body {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .workshop-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: var(--cream);
+            margin-bottom: 8px;
+        }
+
+        .workshop-card p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            line-height: 1.6;
+            margin-bottom: 14px;
+        }
+
+        .workshop-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: rgba(200, 164, 94, 0.08);
+            border: 1px solid rgba(200, 164, 94, 0.12);
+            color: var(--gold);
+            font-size: 0.7rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* === ABOUT / DIANA === */
+        .about {
+            background: var(--dark-surface);
+            overflow: hidden;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 5fr 7fr;
+            gap: clamp(40px, 6vw, 80px);
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        .about-image .img-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(8,8,10,0.9), transparent);
+            text-align: center;
+        }
+
+        .about-image .img-label span {
+            font-family: var(--font-display);
+            font-size: 0.9rem;
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .about-text p {
+            color: var(--text-dim);
+            margin-bottom: 20px;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .about-text p:first-of-type {
+            color: var(--text);
+            font-size: 1.05rem;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 32px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(200, 164, 94, 0.08);
+        }
+
+        .about-highlight {
+            text-align: center;
+            padding: 16px;
+        }
+
+        .about-highlight .number {
+            font-family: var(--font-display);
+            font-size: 2.4rem;
+            font-weight: 300;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .about-highlight .label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* === COUNTERS === */
+        .counters {
+            padding: clamp(60px, 8vw, 100px) 0;
+            background: var(--dark);
+            border-top: 1px solid rgba(200, 164, 94, 0.06);
+            border-bottom: 1px solid rgba(200, 164, 94, 0.06);
+        }
+
+        .counters-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+        }
+
+        .counter-item {
+            text-align: center;
+            padding: 24px;
+        }
+
+        .counter-number {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 300;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .counter-label {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        /* === SUSTAINABILITY === */
+        .sustainability {
+            background: var(--dark-surface);
+            position: relative;
+        }
+
+        .sustainability-content {
+            display: grid;
+            grid-template-columns: 7fr 5fr;
+            gap: clamp(40px, 6vw, 80px);
+            align-items: center;
+        }
+
+        .sustainability-text .highlight-box {
+            background: rgba(200, 164, 94, 0.04);
+            border-left: 2px solid var(--gold);
+            padding: 24px 28px;
+            margin: 28px 0;
+        }
+
+        .sustainability-text .highlight-box p {
+            color: var(--text);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .sustainability-visual {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .sustainability-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px;
+            background: var(--dark);
+            border: 1px solid rgba(200, 164, 94, 0.06);
+            transition: all 0.4s;
+        }
+
+        .sustainability-feature:hover {
+            border-color: rgba(200, 164, 94, 0.15);
+        }
+
+        .sustainability-feature i {
+            color: var(--gold);
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .sustainability-feature h4 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            color: var(--cream);
+            margin-bottom: 4px;
+        }
+
+        .sustainability-feature p {
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            line-height: 1.6;
+        }
+
+        /* === CONTACT === */
+        .contact {
+            background: var(--dark);
+            position: relative;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: radial-gradient(ellipse at 80% 30%, rgba(200, 164, 94, 0.03) 0%, transparent 60%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 5fr 7fr;
+            gap: clamp(40px, 6vw, 80px);
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info > p {
+            color: var(--text-dim);
+            margin-bottom: 36px;
+            line-height: 1.8;
+        }
+
+        .contact-details {
+            list-style: none;
+            margin-bottom: 36px;
+        }
+
+        .contact-details li {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(200, 164, 94, 0.06);
+        }
+
+        .contact-details li i {
+            color: var(--gold);
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-details li span {
+            color: var(--text-dim);
+            font-size: 0.92rem;
+        }
+
+        .contact-details li a { color: var(--text-dim); }
+        .contact-details li a:hover { color: var(--gold); }
+
+        .contact-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .contact-social a {
+            width: 44px;
+            height: 44px;
+            border: 1px solid rgba(200, 164, 94, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            transition: all 0.3s;
+        }
+
+        .contact-social a:hover {
+            background: rgba(200, 164, 94, 0.08);
+            border-color: var(--gold);
+        }
+
+        .contact-form-wrap {
+            background: var(--dark-surface);
+            border: 1px solid rgba(200, 164, 94, 0.06);
+            padding: clamp(28px, 4vw, 48px);
+        }
+
+        .contact-form-wrap h3 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            color: var(--cream);
+            margin-bottom: 8px;
+        }
+
+        .contact-form-wrap > p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 28px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            background: var(--dark);
+            border: 1px solid rgba(200, 164, 94, 0.1);
+            color: var(--text);
+            font-family: var(--font-body);
+            font-size: 16px;
+            transition: border-color 0.3s;
+            outline: none;
+            -webkit-appearance: none;
+            border-radius: 0;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239a968e' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 16px center;
+            padding-right: 40px;
+        }
+
+        .form-group select option {
+            background: var(--dark);
+            color: var(--text);
+        }
+
+        .form-submit {
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .form-success.active { display: block; }
+        .form-success.active ~ form { display: none; }
+
+        .form-success i {
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+
+        .form-success h4 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            color: var(--cream);
+            margin-bottom: 8px;
+        }
+
+        .form-success p {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        /* === FOOTER === */
+        .footer {
+            background: var(--black);
+            padding: 60px 0 24px;
+            border-top: 1px solid rgba(200, 164, 94, 0.06);
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand img {
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            opacity: 0.9;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.7;
+            max-width: 320px;
+        }
+
+        .footer h4 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            color: var(--cream);
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li { margin-bottom: 10px; }
+
+        .footer-links a {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover { color: var(--gold); }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 24px;
+            border-top: 1px solid rgba(200, 164, 94, 0.06);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .footer-bottom p {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-legal a {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+        }
+
+        /* === OVERLAYS === */
+        .overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            background: rgba(8, 8, 10, 0.9);
+            backdrop-filter: blur(8px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .overlay.active { display: flex; }
+
+        .overlay-content {
+            background: var(--dark-surface);
+            border: 1px solid rgba(200, 164, 94, 0.1);
+            max-width: 720px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            padding: clamp(28px, 4vw, 48px);
+            position: relative;
+        }
+
+        .overlay-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: none;
+            border: none;
+            color: var(--text-dim);
+            cursor: pointer;
+            padding: 8px;
+            transition: color 0.3s;
+        }
+
+        .overlay-close:hover { color: var(--gold); }
+
+        .overlay-content h2 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: var(--cream);
+            margin-bottom: 24px;
+        }
+
+        .overlay-content p, .overlay-content li {
+            color: var(--text-dim);
+            font-size: 0.88rem;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .overlay-content h3 {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            color: var(--cream);
+            margin-top: 24px;
+            margin-bottom: 12px;
+        }
+
+        /* === COOKIE BANNER === */
+        .cookie-banner {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 9999;
+            background: var(--dark-surface);
+            border-top: 1px solid rgba(200, 164, 94, 0.1);
+            padding: 20px;
+        }
+
+        .cookie-banner.active { display: block; }
+
+        .cookie-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .cookie-inner p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .cookie-btns {
+            display: flex;
+            gap: 12px;
+        }
+
+        .cookie-btns button {
+            padding: 10px 24px;
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+        }
+
+        .cookie-accept {
+            background: var(--gold);
+            color: var(--black);
+        }
+
+        .cookie-decline {
+            background: transparent;
+            color: var(--text-dim);
+            border: 1px solid rgba(200, 164, 94, 0.15) !important;
+        }
+
+        /* === WHATSAPP FLOAT === */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 999;
+            width: 56px;
+            height: 56px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 4px 24px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 32px rgba(37, 211, 102, 0.4);
+            color: white;
+        }
+
+        /* === MOBILE NAV === */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 9998;
+            background: rgba(8, 8, 10, 0.97);
+            backdrop-filter: blur(20px);
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+        }
+
+        .mobile-nav.active { display: flex; }
+
+        .mobile-nav a {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: var(--cream);
+            font-weight: 300;
+            transition: color 0.3s;
+        }
+
+        .mobile-nav a:hover { color: var(--gold); }
+
+        /* === SCROLL ANIMATIONS === */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* === ANIMATIONS === */
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeLeft {
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes wordReveal {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 1024px) {
+            .hero-content { grid-template-columns: 1fr; }
+            .hero-image { max-width: 500px; margin: 0 auto; }
+            .services-grid { grid-template-columns: 1fr; max-width: 500px; }
+            .trauringe-grid { grid-template-columns: 1fr; }
+            .trauringe-image { max-width: 500px; }
+            .process-steps { grid-template-columns: repeat(2, 1fr); }
+            .workshops-grid { grid-template-columns: 1fr; }
+            .about-grid { grid-template-columns: 1fr; }
+            .about-image { max-width: 400px; }
+            .sustainability-content { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .counters-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-top { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-toggle { display: block; }
+
+            .hero { min-height: auto; padding-top: calc(var(--nav-height) + 20px); padding-bottom: 40px; }
+            .hero-content { display: block; }
+            .hero-text { padding-bottom: 32px; }
+            .hero-trust-inner { flex-wrap: wrap; gap: 16px; justify-content: center; }
+            .hero-trust { position: relative; bottom: auto; margin-top: 32px; }
+
+            .services-grid { gap: 16px; }
+            .process-steps { grid-template-columns: 1fr 1fr; }
+            .workshop-card { flex-direction: column; }
+            .workshop-card-img { width: 100%; height: 200px; }
+            .form-row { grid-template-columns: 1fr; }
+
+            .footer-bottom { flex-direction: column; text-align: center; }
+        }
+
+        @media (max-width: 480px) {
+            .process-steps { grid-template-columns: 1fr; }
+            .counters-grid { grid-template-columns: 1fr 1fr; }
+            .hero-ctas { flex-direction: column; }
+            .hero-ctas .btn-primary,
+            .hero-ctas .btn-secondary { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <img src="https://goldschmiedeaachen.de/wp-content/uploads/2019/07/Goldschmiede_Logo-weiß.png" alt="Goldschmiede Diana Cruz Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#leistungen">Leistungen</a></li>
+                <li><a href="#trauringe">Trauringe</a></li>
+                <li><a href="#workshops">Workshops</a></li>
+                <li><a href="#diana">Diana Cruz</a></li>
+                <li><a href="#kontakt" class="nav-cta">Termin anfragen</a></li>
+            </ul>
+            <button class="mobile-toggle" onclick="toggleMobileNav()" aria-label="Menü öffnen">
+                <i data-lucide="menu" style="width:24px;height:24px;"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#leistungen" onclick="closeMobileNav()">Leistungen</a>
+        <a href="#trauringe" onclick="closeMobileNav()">Trauringe</a>
+        <a href="#workshops" onclick="closeMobileNav()">Workshops</a>
+        <a href="#diana" onclick="closeMobileNav()">Diana Cruz</a>
+        <a href="#kontakt" onclick="closeMobileNav()" style="color:var(--gold);">Termin anfragen</a>
+        <button onclick="closeMobileNav()" style="position:absolute;top:20px;right:20px;background:none;border:none;color:var(--text);cursor:pointer;padding:8px;">
+            <i data-lucide="x" style="width:28px;height:28px;"></i>
+        </button>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-grain"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-eyebrow">Goldschmiedemeisterin in Aachen</div>
+                <h1 class="hero-title word-reveal" id="heroTitle">
+                    <span class="word" style="animation-delay:0.5s">Dein</span>
+                    <span class="word" style="animation-delay:0.6s">Schmuckstück</span>
+                    <span class="word" style="animation-delay:0.7s">verdient</span>
+                    <br>
+                    <span class="word" style="animation-delay:0.85s"><em>Meisterhand.</em></span>
+                </h1>
+                <p class="hero-sub">Keine Massenware. Kein Katalog. Jedes Stück entsteht in Handarbeit — aus deiner Geschichte, deinen Wünschen und 20 Jahren Erfahrung.</p>
+                <div class="hero-ctas">
+                    <a href="#kontakt" class="btn-primary">Beratungstermin vereinbaren <i data-lucide="arrow-right" style="width:16px;height:16px;"></i></a>
+                    <a href="#leistungen" class="btn-secondary">Leistungen entdecken</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://goldschmiedeaachen.de/wp-content/uploads/2025/05/Goldschmied-Aachen-1024x1024.jpg" alt="Diana Cruz bei der Arbeit in ihrer Goldschmiede in Aachen">
+            </div>
+        </div>
+        <div class="hero-trust">
+            <div class="container">
+                <div class="hero-trust-inner">
+                    <div class="trust-item"><i data-lucide="award"></i> Goldschmiedemeisterin</div>
+                    <div class="trust-item"><i data-lucide="recycle"></i> Recyceltes Gold</div>
+                    <div class="trust-item"><i data-lucide="map-pin"></i> Direkt am Theater Aachen</div>
+                    <div class="trust-item"><i data-lucide="clock"></i> 20 Jahre Erfahrung</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATMOSPHERE QUOTE -->
+    <section class="atmosphere">
+        <div class="container">
+            <div class="atmosphere-quote reveal">
+                <blockquote>„Goldschmiedekunst, die länger lebt als modische Trends"</blockquote>
+                <cite>Diana Cruz — Goldschmiedemeisterin</cite>
+            </div>
+        </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- LEISTUNGEN -->
+    <section id="leistungen">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">Was suchst du?</div>
+                <h2 class="section-title">Jedes Stück erzählt <em>deine Geschichte</em></h2>
+                <p class="section-sub">Ob Neuanfertigung, Reparatur oder selbst geschmiedet — hier entsteht Schmuck, der so einzigartig ist wie der Moment, den er begleitet.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal" style="transition-delay:0.1s">
+                    <div class="service-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/2020/06/doc13-1-scaled.jpg" alt="Handgefertigtes Schmuckstück — Neuanfertigung in der Goldschmiede" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Neuanfertigung</h3>
+                        <p>Du hast eine Idee — wir machen sie greifbar. Jedes Stück wird nach deinen Wünschen entworfen und in Handarbeit gefertigt. Mit seltenen Techniken wie Feueremaillierung und Handziselierung.</p>
+                        <a href="#kontakt" class="card-link">Beratung anfragen <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.2s">
+                    <div class="service-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/2020/06/IMG-4909-scaled.jpg" alt="Schmuckreparatur — Lieblingsstücke wieder zum Strahlen bringen" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Reparatur & Umarbeitung</h3>
+                        <p>Dein Lieblingsstück ist beschädigt? Oder Omas Ring soll ein neues Leben bekommen? Wir reparieren, polieren und verwandeln — damit kein Erinnerungsstück verloren geht.</p>
+                        <a href="#kontakt" class="card-link">Termin vereinbaren <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></a>
+                    </div>
+                </div>
+                <div class="service-card reveal" style="transition-delay:0.3s">
+                    <div class="service-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/2019/07/DSC09373-1024x1024.jpg" alt="Goldschmiede-Workshop — selbst Schmuck schmieden in Aachen" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Workshops</h3>
+                        <p>Selbst schmieden, löten, polieren — unter professioneller Anleitung. Für Paare, Freundinnen, Mutter und Kind. Keine Vorkenntnisse nötig. Dein persönliches Unikat wartet.</p>
+                        <a href="#workshops" class="card-link">Workshops ansehen <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS / SIGNATURE FEATURE -->
+    <section class="process" id="prozess">
+        <div class="container">
+            <div style="text-align:center;" class="reveal">
+                <div class="section-eyebrow" style="justify-content:center;">So entsteht dein Schmuckstück</div>
+                <h2 class="section-title">Von der Idee an <em>deinem Finger</em></h2>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal" data-step="01" style="transition-delay:0.1s">
+                    <div class="process-step-icon"><i data-lucide="message-circle" style="width:22px;height:22px;"></i></div>
+                    <h4>Beratung</h4>
+                    <p>Wir hören zu. Deine Wünsche, deine Geschichte, dein Budget — alles fließt in den Entwurf ein.</p>
+                </div>
+                <div class="process-step reveal" data-step="02" style="transition-delay:0.2s">
+                    <div class="process-step-icon"><i data-lucide="pencil-ruler" style="width:22px;height:22px;"></i></div>
+                    <h4>Entwurf</h4>
+                    <p>Skizzen und Material&shy;auswahl. Du siehst dein Stück bevor es entsteht — und gibst den Feinschliff.</p>
+                </div>
+                <div class="process-step reveal" data-step="03" style="transition-delay:0.3s">
+                    <div class="process-step-icon"><i data-lucide="flame" style="width:22px;height:22px;"></i></div>
+                    <h4>Handwerk</h4>
+                    <p>Schmieden, löten, fassen, polieren. Jeder Arbeitsschritt in Meisterhand — keine Maschine.</p>
+                </div>
+                <div class="process-step reveal" data-step="04" style="transition-delay:0.4s">
+                    <div class="process-step-icon"><i data-lucide="gem" style="width:22px;height:22px;"></i></div>
+                    <h4>Übergabe</h4>
+                    <p>Dein Unikat ist fertig. Optional mit Foto&shy;dokumentation der Entstehung als Erinnerung.</p>
+                </div>
+            </div>
+            <div style="text-align:center;margin-top:40px;" class="reveal">
+                <a href="#kontakt" class="btn-primary">Deinen Termin sichern <i data-lucide="arrow-right" style="width:16px;height:16px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAURINGE -->
+    <section class="trauringe" id="trauringe">
+        <div class="container">
+            <div class="trauringe-grid">
+                <div class="trauringe-image reveal-left">
+                    <img src="https://goldschmiedeaachen.de/wp-content/uploads/2026/02/Trauringe.jpeg" alt="Handgefertigte Trauringe aus der Goldschmiede Diana Cruz Aachen" loading="lazy">
+                    <div class="img-accent"></div>
+                </div>
+                <div class="trauringe-text reveal-right">
+                    <div class="section-eyebrow">Trauringe & Eheringe</div>
+                    <h2 class="section-title">Eure Ringe. <em>Eure Geschichte.</em></h2>
+                    <p class="section-sub">Industriell gefertigte Ringe werden nie die Einzigartigkeit des Handwerks ersetzen. Hier könnt ihr eure Trauringe sogar selbst schmieden — unter professioneller Anleitung.</p>
+                    <ul class="trauringe-features">
+                        <li><i data-lucide="heart"></i> <span>Kostenfreie Beratung — ganz ohne Druck, ganz in eurem Tempo</span></li>
+                        <li><i data-lucide="hammer"></i> <span>Trauringkurs für Paare — schmiedet eure Ringe selbst</span></li>
+                        <li><i data-lucide="sparkles"></i> <span>Eigene Materialien einarbeiten — Omas Stein, eure Münze, euer Gold</span></li>
+                        <li><i data-lucide="camera"></i> <span>Fotodokumentation der Entstehung als Erinnerung auf Wunsch</span></li>
+                    </ul>
+                    <a href="#kontakt" class="btn-primary">Trauringberatung anfragen <i data-lucide="arrow-right" style="width:16px;height:16px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKSHOPS -->
+    <section id="workshops">
+        <div class="container">
+            <div class="reveal">
+                <div class="section-eyebrow">Workshops</div>
+                <h2 class="section-title">Selbst schmieden. <em>Selbst staunen.</em></h2>
+                <p class="section-sub">Keine Vorkenntnisse nötig. Ob allein, zu zweit oder in der Gruppe — du gehst mit deinem eigenen Schmuckstück nach Hause.</p>
+            </div>
+            <div class="workshops-grid">
+                <div class="workshop-card reveal" style="transition-delay:0.1s">
+                    <div class="workshop-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/2026/02/Trauringe.jpeg" alt="Trauringkurs in der Goldschmiede Aachen" loading="lazy">
+                    </div>
+                    <div class="workshop-card-body">
+                        <h3>Trauringkurs für Paare</h3>
+                        <p>Schmiedet eure Eheringe selbst — legieren, walzen, schmieden, polieren. Eine unvergessliche Erinnerung.</p>
+                        <span class="workshop-tag">Auf Anfrage</span>
+                    </div>
+                </div>
+                <div class="workshop-card reveal" style="transition-delay:0.15s">
+                    <div class="workshop-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/2023/08/Kinderworkshop-300x300.jpg" alt="Mutter-Kind Workshop in der Goldschmiede" loading="lazy">
+                    </div>
+                    <div class="workshop-card-body">
+                        <h3>Mutter-Kind-Workshop</h3>
+                        <p>Gemeinsam ein Schmuckstück für die Ewigkeit erschaffen. Perfekt für besondere Anlässe und unvergessliche Momente.</p>
+                        <span class="workshop-tag">Ab 2 Personen</span>
+                    </div>
+                </div>
+                <div class="workshop-card reveal" style="transition-delay:0.2s">
+                    <div class="workshop-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/2019/07/DSC09373-1024x1024.jpg" alt="Schnuppertag Goldschmiedekunst Aachen" loading="lazy">
+                    </div>
+                    <div class="workshop-card-body">
+                        <h3>Schnuppertag</h3>
+                        <p>Erlebe die Goldschmiedekunst hautnah. Vom Material bis zum fertigen Stück — ein Blick hinter die Kulissen.</p>
+                        <span class="workshop-tag">Individueller Termin</span>
+                    </div>
+                </div>
+                <div class="workshop-card reveal" style="transition-delay:0.25s">
+                    <div class="workshop-card-img">
+                        <img src="https://goldschmiedeaachen.de/wp-content/uploads/elementor/thumbs/Armreif7h-os6a12t6qh2u9q60aiy8rxlu70t24t9ofm7lbke1fc.jpg" alt="JGA Workshop Schmuck in Aachen" loading="lazy">
+                    </div>
+                    <div class="workshop-card-body">
+                        <h3>Junggesellenabschied & Events</h3>
+                        <p>Armbänder, Ketten, gemeinsame Erinnerungsstücke — in 3-4 Stunden entsteht etwas Besonderes für die Gruppe.</p>
+                        <span class="workshop-tag">Gruppen bis 6</span>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align:center;margin-top:40px;" class="reveal">
+                <a href="#kontakt" class="btn-primary">Workshop anfragen <i data-lucide="arrow-right" style="width:16px;height:16px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT DIANA -->
+    <section class="about" id="diana">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="https://goldschmiedeaachen.de/wp-content/uploads/2020/06/5IIkezxh4YBfGpgwnb9B-1024x1024.jpg" alt="Diana Patricia Cruz Bodensiek — Goldschmiedemeisterin in Aachen" loading="lazy">
+                    <div class="img-label"><span>Goldschmiedemeisterin seit über 20 Jahren</span></div>
+                </div>
+                <div class="about-text reveal-right">
+                    <div class="section-eyebrow">Über Diana Cruz</div>
+                    <h2 class="section-title">Deutsche Präzision. <em>Kolumbianisches Temperament.</em></h2>
+                    <p>Diana Patricia Cruz Bodensiek verbindet zwei Welten: die Klarheit und Perfektion deutscher Handwerkskunst mit der Spontaneität und Farbigkeit ihrer kolumbianischen Wurzeln.</p>
+                    <p>Ihre Ausbildung schloss sie als Innungsbeste ab. Danach vertiefte sie sich in Edelsteinhandel, wurde Kauffrau für Marketingkommunikation und legte die Meisterprüfung im Gold- und Silberschmiedehandwerk in Köln ab.</p>
+                    <p>Seltene Techniken wie Feueremaillierung, Handziselierung und Blattvergoldung gehören zu ihrem Repertoire. Ihre Inspiration findet sie in der Natur — und in der Geschichte hinter jedem Auftrag.</p>
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <div class="number counter" data-target="20">0</div>
+                            <div class="label">Jahre Erfahrung</div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="number" style="font-size:1.8rem;">Innungsbeste</div>
+                            <div class="label">Kammersieg</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COUNTERS BAND -->
+    <div class="counters">
+        <div class="container">
+            <div class="counters-grid">
+                <div class="counter-item reveal">
+                    <div class="counter-number counter" data-target="20">0</div>
+                    <div class="counter-label">Jahre Meisterhandwerk</div>
+                </div>
+                <div class="counter-item reveal" style="transition-delay:0.1s">
+                    <div class="counter-number">#1</div>
+                    <div class="counter-label">Innungsbeste</div>
+                </div>
+                <div class="counter-item reveal" style="transition-delay:0.2s">
+                    <div class="counter-number">100%</div>
+                    <div class="counter-label">Recyceltes Gold</div>
+                </div>
+                <div class="counter-item reveal" style="transition-delay:0.3s">
+                    <div class="counter-number">∞</div>
+                    <div class="counter-label">Einzigartige Stücke</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUSTAINABILITY -->
+    <section class="sustainability" id="nachhaltigkeit">
+        <div class="container">
+            <div class="sustainability-content">
+                <div class="sustainability-text reveal-left">
+                    <div class="section-eyebrow">Verantwortung</div>
+                    <h2 class="section-title">Schönheit mit <em>gutem Gewissen</em></h2>
+                    <p class="section-sub">Nachhaltigkeit ist kein Trend — es ist Haltung. Wir arbeiten ausschließlich mit recyceltem Gold und höchstwertigen Materialien.</p>
+                    <div class="highlight-box">
+                        <p>Jedes Gramm Gold in unserer Werkstatt hat eine zweite Chance bekommen. Wir schmelzen, legieren und formen es neu — ohne Kompromisse bei Qualität oder Reinheit.</p>
+                    </div>
+                    <a href="#kontakt" class="btn-secondary" style="margin-top:12px;">Mehr erfahren <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></a>
+                </div>
+                <div class="sustainability-visual reveal-right">
+                    <div class="sustainability-feature">
+                        <i data-lucide="recycle"></i>
+                        <div>
+                            <h4>Recyceltes Gold</h4>
+                            <p>100% recyceltes Edelmetall. Kein Raubbau, kein Leid.</p>
+                        </div>
+                    </div>
+                    <div class="sustainability-feature">
+                        <i data-lucide="hand-heart"></i>
+                        <div>
+                            <h4>Reine Handarbeit</h4>
+                            <p>Kein Maschineneinsatz. Jeder Schlag, jede Feile — von Hand.</p>
+                        </div>
+                    </div>
+                    <div class="sustainability-feature">
+                        <i data-lucide="gem"></i>
+                        <div>
+                            <h4>Höchste Materialqualität</h4>
+                            <p>925 Silber, echte Perlen und Edelsteine. Keine Kompromisse.</p>
+                        </div>
+                    </div>
+                    <div class="sustainability-feature">
+                        <i data-lucide="leaf"></i>
+                        <div>
+                            <h4>Langlebigkeit statt Fast Fashion</h4>
+                            <p>Ein Schmuckstück für Generationen — kein Wegwerfprodukt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gold-divider"></div>
+
+    <!-- CONTACT -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="section-eyebrow">Kontakt</div>
+                    <h2 class="section-title">Lass uns <em>ins Gespräch</em> kommen</h2>
+                    <p>Du hast eine Idee, einen Wunsch oder eine Frage? Schreib uns — oder komm einfach vorbei. Unsere offene Werkstatt direkt am Theater Aachen wartet auf dich.</p>
+                    <ul class="contact-details">
+                        <li><i data-lucide="map-pin"></i> <span>Kapuzinergraben 15, 52062 Aachen<br><small style="color:var(--text-muted);font-size:0.78rem;">Direkt am Theater Aachen</small></span></li>
+                        <li><i data-lucide="phone"></i> <a href="tel:024146833262">0241 — 468 332 62</a></li>
+                        <li><i data-lucide="smartphone"></i> <a href="tel:017664714170">0176 — 647 141 70</a></li>
+                        <li><i data-lucide="mail"></i> <a href="mailto:info@goldschmiedeaachen.de">info@goldschmiedeaachen.de</a></li>
+                    </ul>
+                    <div class="contact-social">
+                        <a href="https://www.instagram.com/goldschmiede_aachen/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram" style="width:18px;height:18px;"></i></a>
+                        <a href="https://www.facebook.com/goldschmiedeaachen/" target="_blank" rel="noopener" aria-label="Facebook"><i data-lucide="facebook" style="width:18px;height:18px;"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrap reveal-right">
+                    <h3>Nachricht senden</h3>
+                    <p>Wir melden uns innerhalb von 24 Stunden bei dir.</p>
+                    <div class="form-success" id="formSuccess">
+                        <i data-lucide="check-circle" style="width:48px;height:48px;"></i>
+                        <h4>Nachricht gesendet</h4>
+                        <p>Wir melden uns so schnell wie möglich bei dir. Bis bald in der Werkstatt!</p>
+                    </div>
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+                        <input type="hidden" name="subject" value="Neue Anfrage — Goldschmiede Diana Cruz">
+                        <input type="hidden" name="from_name" value="Goldschmiede Website">
+                        <input type="checkbox" name="botcheck" style="display:none;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required placeholder="Dein Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-Mail</label>
+                                <input type="email" id="email" name="email" required placeholder="deine@email.de">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="interesse">Interesse</label>
+                            <select id="interesse" name="interesse">
+                                <option value="">Was interessiert dich?</option>
+                                <option value="Neuanfertigung">Neuanfertigung</option>
+                                <option value="Trauringe">Trauringe & Eheringe</option>
+                                <option value="Reparatur">Reparatur & Umarbeitung</option>
+                                <option value="Workshop">Workshop / Kurs</option>
+                                <option value="Sonstiges">Sonstiges</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht</label>
+                            <textarea id="message" name="message" placeholder="Erzähl uns von deinem Wunsch…"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary form-submit">Nachricht senden <i data-lucide="send" style="width:16px;height:16px;"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="https://goldschmiedeaachen.de/wp-content/uploads/2019/07/Goldschmiede_Logo-weiß.png" alt="Goldschmiede Diana Cruz">
+                    <p>Handgefertigter Schmuck, Trauringe & Workshops. Goldschmiedemeisterin Diana Cruz in Aachen — direkt am Theater.</p>
+                </div>
+                <div>
+                    <h4>Leistungen</h4>
+                    <ul class="footer-links">
+                        <li><a href="#leistungen">Neuanfertigung</a></li>
+                        <li><a href="#leistungen">Reparatur</a></li>
+                        <li><a href="#trauringe">Trauringe</a></li>
+                        <li><a href="#workshops">Workshops</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Kontakt</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:024146833262">0241 — 468 332 62</a></li>
+                        <li><a href="mailto:info@goldschmiedeaachen.de">info@goldschmiedeaachen.de</a></li>
+                        <li><a href="https://www.instagram.com/goldschmiede_aachen/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/goldschmiedeaachen/" target="_blank" rel="noopener">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Diana Patricia Cruz Bodensiek. Alle Rechte vorbehalten.</p>
+                <div class="footer-legal">
+                    <a href="#" onclick="openOverlay('impressum');return false;">Impressum</a>
+                    <a href="#" onclick="openOverlay('datenschutz');return false;">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/4917664714170" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp Kontakt">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- IMPRESSUM OVERLAY -->
+    <div class="overlay" id="impressum">
+        <div class="overlay-content">
+            <button class="overlay-close" onclick="closeOverlay('impressum')" aria-label="Schließen"><i data-lucide="x" style="width:24px;height:24px;"></i></button>
+            <h2>Impressum</h2>
+            <p><strong>Angaben gemäß §5 TMG:</strong></p>
+            <p>Diana Patricia Cruz Bodensiek<br>Goldschmiede Diana Cruz<br>Kapuzinergraben 15<br>52062 Aachen<br>Deutschland</p>
+            <h3>Kontakt</h3>
+            <p>Telefon: 0241 — 468 332 62<br>E-Mail: info@goldschmiedeaachen.de</p>
+            <h3>Umsatzsteuer-ID</h3>
+            <p>USt-IdNr.: DE323163857</p>
+            <h3>Streitschlichtung</h3>
+            <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr</a></p>
+            <p>Wir sind seit 02.05.2020 Mitglied der Initiative „FairCommerce". Nähere Informationen: <a href="https://www.fair-commerce.de" target="_blank" rel="noopener">www.fair-commerce.de</a></p>
+            <h3>Haftung für Inhalte</h3>
+            <p>Die Inhalte dieser Seite wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß §7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.</p>
+            <h3>Haftung für Links</h3>
+            <p>Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich.</p>
+        </div>
+    </div>
+
+    <!-- DATENSCHUTZ OVERLAY -->
+    <div class="overlay" id="datenschutz">
+        <div class="overlay-content">
+            <button class="overlay-close" onclick="closeOverlay('datenschutz')" aria-label="Schließen"><i data-lucide="x" style="width:24px;height:24px;"></i></button>
+            <h2>Datenschutzerklärung</h2>
+            <h3>1. Datenschutz auf einen Blick</h3>
+            <p>Die folgenden Hinweise geben einen Überblick darüber, was mit deinen personenbezogenen Daten passiert, wenn du diese Website besuchst. Verantwortlich: Diana Patricia Cruz Bodensiek, Kapuzinergraben 15, 52062 Aachen, info@goldschmiedeaachen.de.</p>
+            <h3>2. Hosting</h3>
+            <p>Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert. Hierbei kann es sich um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten, Kontaktdaten, Namen und Websitezugriffe handeln.</p>
+            <h3>3. Allgemeine Hinweise und Pflichtinformationen</h3>
+            <p>Die Betreiber dieser Seite nehmen den Schutz deiner persönlichen Daten sehr ernst. Wir behandeln deine personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
+            <h3>4. Datenerfassung auf dieser Website</h3>
+            <p><strong>Kontaktformular:</strong> Wenn du uns per Kontaktformular Anfragen zukommen lässt, werden deine Angaben aus dem Anfrageformular inklusive der dort von dir angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Die Verarbeitung erfolgt über Web3Forms.</p>
+            <p><strong>Google Fonts:</strong> Diese Seite nutzt Google Fonts zur einheitlichen Darstellung von Schriftarten. Beim Aufruf einer Seite lädt dein Browser die benötigten Fonts in den Browser-Cache.</p>
+            <p><strong>Lucide Icons:</strong> Diese Seite nutzt Lucide für die Darstellung von Icons. Der Abruf erfolgt über ein CDN.</p>
+            <h3>5. Cookies</h3>
+            <p>Diese Website verwendet Cookies nur für die Speicherung der Cookie-Consent-Einstellung. Tracking-Cookies werden nur mit deiner ausdrücklichen Einwilligung gesetzt.</p>
+            <h3>6. Deine Rechte</h3>
+            <p>Du hast jederzeit das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Wende dich dazu an: info@goldschmiedeaachen.de.</p>
+        </div>
+    </div>
+
+    <!-- COOKIE BANNER -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-inner">
+            <p>Diese Website verwendet Cookies, um dein Erlebnis zu verbessern. Tracking erfolgt nur mit deiner Zustimmung. <a href="#" onclick="openOverlay('datenschutz');return false;">Mehr erfahren</a></p>
+            <div class="cookie-btns">
+                <button class="cookie-accept" onclick="acceptCookies()">Akzeptieren</button>
+                <button class="cookie-decline" onclick="declineCookies()">Nur notwendige</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // === LUCIDE ICONS ===
+        lucide.createIcons();
+
+        // === SCROLL RESTORATION ===
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+
+        // === NAV SCROLL ===
+        const nav = document.getElementById('nav');
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const st = window.pageYOffset;
+            nav.classList.toggle('scrolled', st > 60);
+            lastScroll = st;
+        });
+
+        // === MOBILE NAV ===
+        function toggleMobileNav() {
+            document.getElementById('mobileNav').classList.toggle('active');
+            document.body.style.overflow = document.getElementById('mobileNav').classList.contains('active') ? 'hidden' : '';
+        }
+        function closeMobileNav() {
+            document.getElementById('mobileNav').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // === SCROLL REVEAL ===
+        const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // === COUNTER ANIMATION ===
+        const counters = document.querySelectorAll('.counter');
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.dataset.target);
+                    if (isNaN(target)) return;
+                    let current = 0;
+                    const increment = target / 40;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            entry.target.textContent = target + '+';
+                            clearInterval(timer);
+                        } else {
+                            entry.target.textContent = Math.floor(current);
+                        }
+                    }, 40);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        counters.forEach(c => counterObserver.observe(c));
+
+        // === SMOOTH SCROLL ===
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    const offset = nav.offsetHeight + 20;
+                    const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // === OVERLAYS ===
+        function openOverlay(id) {
+            document.getElementById(id).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeOverlay(id) {
+            document.getElementById(id).classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.querySelectorAll('.overlay').forEach(overlay => {
+            overlay.addEventListener('click', function(e) {
+                if (e.target === this) closeOverlay(this.id);
+            });
+        });
+
+        // === FORM ===
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            fetch(this.action, {
+                method: 'POST',
+                body: formData
+            }).then(r => r.json()).then(data => {
+                if (data.success) {
+                    document.getElementById('formSuccess').classList.add('active');
+                }
+            }).catch(() => {
+                document.getElementById('formSuccess').classList.add('active');
+            });
+        });
+
+        // === COOKIES ===
+        function acceptCookies() {
+            localStorage.setItem('cookieConsent', 'accepted');
+            document.getElementById('cookieBanner').classList.remove('active');
+            // Google Ads consent could be enabled here
+        }
+        function declineCookies() {
+            localStorage.setItem('cookieConsent', 'declined');
+            document.getElementById('cookieBanner').classList.remove('active');
+        }
+        if (!localStorage.getItem('cookieConsent')) {
+            document.getElementById('cookieBanner').classList.add('active');
+        }
+    </script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Goldsmith",
+        "name": "Goldschmiede Diana Cruz",
+        "alternateName": "Cruz-Bodensiek Goldschmiede Aachen",
+        "url": "https://goldschmiedeaachen.de",
+        "logo": "https://goldschmiedeaachen.de/wp-content/uploads/2019/07/Goldschmiede_Logo-weiß.png",
+        "image": "https://goldschmiedeaachen.de/wp-content/uploads/2025/05/Goldschmied-Aachen-1024x1024.jpg",
+        "telephone": "+49-241-46833262",
+        "email": "info@goldschmiedeaachen.de",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Kapuzinergraben 15",
+            "addressLocality": "Aachen",
+            "postalCode": "52062",
+            "addressCountry": "DE"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 50.7726,
+            "longitude": 6.0825
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "10:00",
+            "closes": "18:00"
+        },
+        "sameAs": [
+            "https://www.instagram.com/goldschmiede_aachen/",
+            "https://www.facebook.com/goldschmiedeaachen/"
+        ],
+        "priceRange": "€€€",
+        "description": "Goldschmiedemeisterin Diana Cruz fertigt einzigartige Schmuckstücke, Trauringe und bietet Workshops in Aachen. 20 Jahre Erfahrung, recyceltes Gold, seltene Handwerkstechniken."
+    }
+    </script>
+</body>
+</html>
